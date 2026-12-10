@@ -4,7 +4,7 @@
     "redocly": "redocly"
   },
   "devDependencies": {
-    "@openapitools/openapi-generator-cli": "^2.41.0",
+    "@openapitools/openapi-generator-cli": "^2.44.1",
     "@redocly/cli": "^2.59.0"
   }
 }
